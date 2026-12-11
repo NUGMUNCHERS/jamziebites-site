@@ -103,8 +103,18 @@ window.JAMZIE = {
      category: "cinematic" | "fullbody" | "halfbody" | "headshot" | "chibi" | "refsheet"
      w / h: the image's pixel size (keeps the layout from jumping while loading).
      thumb (optional): a smaller copy (~1100px wide) in assets/art/sm/ for the grid, so the
-     page loads fast; the full-size "src" still opens when someone clicks the piece. */
+     page loads fast; the full-size "src" still opens when someone clicks the piece.
+     credit (optional): ends the image description. Leave it out for "Furry art by Jamzie";
+     use "Art by Jamzie" for pieces with human characters. */
   gallery: [
+    {
+      src: "assets/art/throne-room.jpg", thumb: "assets/art/sm/throne-room.jpg", w: 2000, h: 1441,
+      title: "Throne Room",
+      category: "cinematic",
+      tier: "Cinematic Illustration",
+      credit: "Art by Jamzie",
+      alt: "A smirking, dark-haired lord in a white fur mantle and gold-trimmed plum robes lounges on a gothic throne before a glowing violet stained-glass window, while a veiled knight in dark armor stands beside him holding a long segmented blade."
+    },
     {
       src: "assets/art/stargazer-astronaut.jpg", thumb: "assets/art/sm/stargazer-astronaut.jpg", w: 2000, h: 1119,
       title: "Stargazer",

@@ -389,7 +389,7 @@
   /* ---------- Gallery + lightbox ---------- */
   var CAT = { cinematic: "Cinematic", fullbody: "Full Body", halfbody: "Half Body", headshot: "Headshots", chibi: "Chibis & Stickers", refsheet: "Ref Sheets" };
   /* image descriptions also name the artist, for screen readers and image search */
-  var artAlt = function (a) { return (a.alt || a.title) + " Furry art by Jamzie (JamzieBites)."; };
+  var artAlt = function (a) { return (a.alt || a.title) + " " + (a.credit || "Furry art by Jamzie") + " (JamzieBites)."; };
   var grid = $("#gallery-grid");
   var art = C.gallery || [];
   if (grid) {

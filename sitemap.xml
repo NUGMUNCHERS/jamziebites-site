@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://jamziebites.com/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  <url><loc>https://jamziebites.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://jamziebites.com/assets/art/throne-room.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/stargazer-astronaut.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/porch-moonlight.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/poodle-chibi-sheet.jpg</image:loc></image:image>
@@ -32,7 +33,8 @@
     <image:image><image:loc>https://jamziebites.com/assets/art/poodle-chibi-sheet.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/sweet-grin-headshot.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://jamziebites.com/cinematic-furry-art.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  <url><loc>https://jamziebites.com/cinematic-furry-art.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://jamziebites.com/assets/art/throne-room.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/stargazer-astronaut.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/porch-moonlight.jpg</image:loc></image:image>
     <image:image><image:loc>https://jamziebites.com/assets/art/sweet-grin-headshot.jpg</image:loc></image:image>

@@ -1367,6 +1367,7 @@ textarea.input { min-height: 130px; resize: vertical; line-height: 1.5; }
   #gallery-grid::-webkit-scrollbar { display: none; }
   #gallery-grid .gallery-item { flex: 0 0 74%; margin: 0; scroll-snap-align: center; }
   #gallery-grid .gallery-item img { aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+  #gallery-grid img[src*="throne-room"] { object-position: 76% 50%; } /* keep both characters in the crop */
   .gallery-swipe {
     display: block; text-align: center; margin: 4px 0 0;
     font-family: var(--font-hand); font-size: 1.05rem; color: var(--ink-soft);
